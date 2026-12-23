@@ -1,0 +1,21 @@
+{
+ "name": "Achadinhos",
+ "short_name": "Achadinhos",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#fc2a8f",
+ "theme_color": "#fc2a8f",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
