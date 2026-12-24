@@ -232,6 +232,33 @@ def coletar_instagram(api):
         return None
 
 
+def coletar_campanhas(api, hoje, inicio, anteriores):
+    """TODAS as campanhas da conta (não só a principal): lista + métricas de hoje e de 7 dias.
+    Se falhar, mantém o bloco anterior (ou lista vazia) — nunca derruba a coleta principal."""
+    try:
+        periodo = json.dumps({"since": inicio, "until": hoje})
+        so_hoje = json.dumps({"since": hoje, "until": hoje})
+        base = "id,name,status,effective_status"
+        lista = ler_lista(api, "campanhas da conta", CONTA["id"] + "/campaigns", {"fields": base + ",daily_budget,lifetime_budget"})
+        ins = CONTA["id"] + "/insights"
+        campos_c = "campaign_id,campaign_name," + CAMPOS
+        tot7 = ler_lista(api, "campanhas 7 dias", ins, {"fields": campos_c, "level": "campaign", "time_range": periodo})
+        toth = ler_lista(api, "campanhas hoje", ins, {"fields": campos_c, "level": "campaign", "time_range": so_hoje})
+        m7 = {str(l["campaign_id"]): metricas(l) for l in tot7}
+        mh = {str(l["campaign_id"]): metricas(l) for l in toth}
+        saida = []
+        for c in lista:
+            it = item(c)
+            it["hoje"] = mh.get(it["id"], metricas(None))
+            it["ultimos_7_dias"] = m7.get(it["id"], metricas(None))
+            saida.append(it)
+        ordem = {"ACTIVE": 0, "PAUSED": 1}
+        saida.sort(key=lambda x: (ordem.get(x["status_efetivo"], 2), -x["hoje"]["gasto"]))
+        return saida
+    except Exception:
+        return anteriores if isinstance(anteriores, list) else []
+
+
 # ---------- Ciclo ----------
 def coletar(api, intervalo):
     momento = agora()
@@ -269,6 +296,7 @@ def coletar(api, intervalo):
             "por_dia": guarda_antigos(velho.get("por_dia") or [], por_dia, inicio, lambda x: x["data"]),
             "por_dia_anuncio": guarda_antigos(velho.get("por_dia_anuncio") or [], por_dia_anuncio, inicio, lambda x: (x["data"], str(x.get("id")))),
             "estrutura": {"campanha": estrutura},
+            "campanhas": coletar_campanhas(api, hoje, inicio, velho.get("campanhas")),
             "instagram": coletar_instagram(api),
         }
     except (KeyError, TypeError, AttributeError) as e:

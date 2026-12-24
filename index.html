@@ -199,7 +199,7 @@ a{color:var(--azul2)}
 <button data-ir="concorrentes"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/></svg><span class="lon">Concorrentes</span><span class="cur">Rivais</span></button>
 </nav>
 <div class="acoes"><button class="b p" data-a="resumo">Resumo do dia</button><button class="b" data-ir="dados">Metas e dados</button></div></div>
-<div class="corpo"><main id="app" tabindex="-1"></main><footer id="rodape"></footer></div>
+<div class="corpo"><main id="app" tabindex="-1"></main><footer id="rodape"></footer><div id="todasCampanhas"></div></div>
 </div>
 <dialog id="dlg" aria-labelledby="dlgT"></dialog>
 <div id="dica" role="status"></div><div id="torrada" role="status" aria-live="polite"></div>
@@ -1031,6 +1031,37 @@ dlg.addEventListener('close',()=>setTimeout(redesenhaSePuder));
 const ciclo=async()=>{await buscaAuto();redesenhaSePuder()};
 buscaAuto().then(()=>{render();setInterval(ciclo,60000)});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-ultimaBusca>60000)ciclo()});
+})();
+</script>
+<script>
+(function(){
+'use strict';
+var caixa=document.getElementById('todasCampanhas');
+if(!caixa)return;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function brl(v){return v==null?'—':'R$ '+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function rotulo(st){return{ACTIVE:'Ativa',PAUSED:'Pausada',ARCHIVED:'Arquivada',DELETED:'Excluída',PENDING_REVIEW:'Em análise',DISAPPROVED:'Reprovada',IN_PROCESS:'Em processo',WITH_ISSUES:'Com problemas'}[st]||st||'—'}
+function desenha(d){
+  var lista=(d&&d.campanhas)||[];
+  if(!lista.length){caixa.innerHTML='';return}
+  var h='<div style="margin:14px 4px 4px;padding:12px 14px;border:1px solid rgba(255,255,255,.14);border-radius:12px">'
+    +'<div style="font-weight:700;margin-bottom:8px">Todas as campanhas da conta ' + esc((d.conta||{}).nome||'') + ' (' + lista.length + ')</div>';
+  lista.forEach(function(c){
+    var hj=c.hoje||{}, ativa=c.status_efetivo==='ACTIVE';
+    h+='<div style="display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:7px 0;border-top:1px solid rgba(255,255,255,.08)">'
+      +'<span style="width:9px;height:9px;border-radius:50%;background:'+(ativa?'#2ecc71':'#8a8f98')+';display:inline-block"></span>'
+      +'<span style="font-weight:600;flex:1 1 180px">'+esc(c.nome)+'</span>'
+      +'<span style="opacity:.75">'+rotulo(c.status_efetivo)+'</span>'
+      +'<span>hoje: <b>'+brl(hj.gasto)+'</b></span>'
+      +'<span><b>'+(hj.leads||0)+'</b> Leads</span>'
+      +'<span>CPL <b>'+brl(hj.cpl)+'</b></span>'
+      +'<span style="opacity:.75">7 dias: '+brl((c.ultimos_7_dias||{}).gasto)+' · '+((c.ultimos_7_dias||{}).leads||0)+' Leads</span>'
+      +'</div>';
+  });
+  caixa.innerHTML=h+'</div>';
+}
+function busca(){fetch('dados.json',{cache:'no-store'}).then(function(r){return r.json()}).then(desenha).catch(function(){})}
+busca();setInterval(busca,60000);
 })();
 </script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}</script></body>
