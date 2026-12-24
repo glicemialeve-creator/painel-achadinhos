@@ -60,6 +60,7 @@ from pathlib import Path
 
 CONTA = {"id": "act_2666012413864221", "nome": "ADS 2027"}
 CAMPANHA_ID = "120251961002810379"
+IG_ID = "17841467250146090"  # @achadinhosdanara.casa (conta comercial ligada a Pagina)
 PASTA = Path(__file__).resolve().parent
 DADOS = PASTA / "dados.json"
 HISTORICO = PASTA / "historico.jsonl"
@@ -210,6 +211,27 @@ def anterior():
         return {}
 
 
+def coletar_instagram(api):
+    """Le o perfil e os insights do Instagram. Se falhar, devolve None (o resto segue)."""
+    try:
+        perfil = ler(api, "instagram perfil", IG_ID, {"fields": "username,followers_count,media_count"})
+        alcance = ler(api, "instagram alcance", IG_ID + "/insights", {"metric": "reach", "period": "day"})
+        views = ler(api, "instagram views", IG_ID + "/insights", {"metric": "views", "period": "day", "metric_type": "total_value"})
+        valores = ((alcance.get("data") or [{}])[0].get("values") or [])
+        ultimo = valores[-1] if valores else {}
+        views_data = (views.get("data") or [{}])[0]
+        return {
+            "usuario": perfil.get("username") or "",
+            "seguidores": int(num(perfil.get("followers_count"))),
+            "posts": int(num(perfil.get("media_count"))),
+            "alcance_dia": ultimo.get("value"),
+            "alcance_data": str(ultimo.get("end_time", ""))[:10] or None,
+            "views_total": (views_data.get("total_value") or {}).get("value"),
+        }
+    except Exception:
+        return None
+
+
 # ---------- Ciclo ----------
 def coletar(api, intervalo):
     momento = agora()
@@ -247,6 +269,7 @@ def coletar(api, intervalo):
             "por_dia": guarda_antigos(velho.get("por_dia") or [], por_dia, inicio, lambda x: x["data"]),
             "por_dia_anuncio": guarda_antigos(velho.get("por_dia_anuncio") or [], por_dia_anuncio, inicio, lambda x: (x["data"], str(x.get("id")))),
             "estrutura": {"campanha": estrutura},
+            "instagram": coletar_instagram(api),
         }
     except (KeyError, TypeError, AttributeError) as e:
         raise FalhaLeitura("montagem dos dados", limpa_erro(e)) from None
