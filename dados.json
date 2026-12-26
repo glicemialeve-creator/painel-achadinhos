@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-25T20:53:35-03:00",
+ "atualizado_em": "2026-12-26T00:27:48-03:00",
  "intervalo_min": 5,
- "data_hoje": "2026-12-25",
+ "data_hoje": "2026-12-26",
  "conta": {
   "id": "act_2666012413864221",
   "nome": "ADS 2027"
@@ -27,8 +27,8 @@
   "pct_pagina_lead": null
  },
  "ultimos_7_dias": {
-  "inicio": "2026-12-19",
-  "fim": "2026-12-25",
+  "inicio": "2026-12-20",
+  "fim": "2026-12-26",
   "gasto": 39.56,
   "impressoes": 2179,
   "alcance": 1885,
@@ -177,23 +177,23 @@
     "pct_pagina_lead": null
    },
    "ultimos_7_dias": {
-    "gasto": 27.23,
-    "impressoes": 1594,
-    "alcance": 1324,
-    "frequencia": 1.2,
-    "cpm": 17.08,
-    "cliques_todos": 76,
-    "ctr_todos": 4.77,
-    "cpc_todos": 0.36,
-    "cliques_link": 67,
-    "ctr_link": 4.2,
-    "cpc_link": 0.41,
-    "paginas": 47,
-    "leads": 25,
-    "cpl": 1.09,
-    "custo_pagina": 0.58,
-    "pct_clique_pagina": 70.1,
-    "pct_pagina_lead": 53.2
+    "gasto": 22.73,
+    "impressoes": 1317,
+    "alcance": 1088,
+    "frequencia": 1.21,
+    "cpm": 17.26,
+    "cliques_todos": 54,
+    "ctr_todos": 4.1,
+    "cpc_todos": 0.42,
+    "cliques_link": 45,
+    "ctr_link": 3.42,
+    "cpc_link": 0.51,
+    "paginas": 37,
+    "leads": 23,
+    "cpl": 0.99,
+    "custo_pagina": 0.61,
+    "pct_clique_pagina": 82.2,
+    "pct_pagina_lead": 62.2
    }
   }
  ],
@@ -201,8 +201,8 @@
   "usuario": "achadinhosdanara.casa",
   "seguidores": 262,
   "posts": 47,
-  "alcance_dia": 20,
+  "alcance_dia": 21,
   "alcance_data": "2026-12-25",
-  "views_total": 350
+  "views_total": 351
  }
 }
