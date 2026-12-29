@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-28T14:55:14-03:00",
+ "atualizado_em": "2026-12-28T22:22:31-03:00",
  "intervalo_min": 5,
  "data_hoje": "2026-12-28",
  "conta": {
@@ -223,20 +223,20 @@
     "pct_pagina_lead": 100.0
    },
    "ultimos_7_dias": {
-    "gasto": 11.8,
-    "impressoes": 682,
-    "alcance": 625,
+    "gasto": 11.84,
+    "impressoes": 684,
+    "alcance": 627,
     "frequencia": 1.09,
-    "cpm": 17.3,
+    "cpm": 17.31,
     "cliques_todos": 38,
-    "ctr_todos": 5.57,
+    "ctr_todos": 5.56,
     "cpc_todos": 0.31,
     "cliques_link": 38,
-    "ctr_link": 5.57,
+    "ctr_link": 5.56,
     "cpc_link": 0.31,
     "paginas": 23,
     "leads": 9,
-    "cpl": 1.31,
+    "cpl": 1.32,
     "custo_pagina": 0.51,
     "pct_clique_pagina": 60.5,
     "pct_pagina_lead": 39.1
@@ -245,10 +245,10 @@
  ],
  "instagram": {
   "usuario": "achadinhosdanara.casa",
-  "seguidores": 261,
-  "posts": 55,
-  "alcance_dia": 10,
+  "seguidores": 260,
+  "posts": 56,
+  "alcance_dia": 22,
   "alcance_data": "2026-12-28",
-  "views_total": 750
+  "views_total": 784
  }
 }
