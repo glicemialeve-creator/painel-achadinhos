@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-30T06:59:07-03:00",
+ "atualizado_em": "2026-12-30T14:29:02-03:00",
  "intervalo_min": 5,
  "data_hoje": "2026-12-30",
  "conta": {
@@ -112,11 +112,11 @@
    "orcamento_dia": null,
    "orcamento_total": null,
    "hoje": {
-    "gasto": 0.32,
-    "impressoes": 4,
-    "alcance": 2,
-    "frequencia": 2.0,
-    "cpm": 80.0,
+    "gasto": 0.71,
+    "impressoes": 11,
+    "alcance": 10,
+    "frequencia": 1.1,
+    "cpm": 64.55,
     "cliques_todos": 0,
     "ctr_todos": 0.0,
     "cpc_todos": null,
@@ -131,21 +131,21 @@
     "pct_pagina_lead": null
    },
    "ultimos_7_dias": {
-    "gasto": 34.19,
-    "impressoes": 362,
-    "alcance": 322,
+    "gasto": 34.58,
+    "impressoes": 370,
+    "alcance": 329,
     "frequencia": 1.12,
-    "cpm": 94.45,
+    "cpm": 93.46,
     "cliques_todos": 21,
-    "ctr_todos": 5.8,
-    "cpc_todos": 1.63,
+    "ctr_todos": 5.68,
+    "cpc_todos": 1.65,
     "cliques_link": 16,
-    "ctr_link": 4.42,
-    "cpc_link": 2.14,
+    "ctr_link": 4.32,
+    "cpc_link": 2.16,
     "paginas": 10,
     "leads": 3,
-    "cpl": 11.4,
-    "custo_pagina": 3.42,
+    "cpl": 11.53,
+    "custo_pagina": 3.46,
     "pct_clique_pagina": 62.5,
     "pct_pagina_lead": 30.0
    }
@@ -337,10 +337,10 @@
  ],
  "instagram": {
   "usuario": "achadinhosdanara.casa",
-  "seguidores": 258,
+  "seguidores": 257,
   "posts": 58,
-  "alcance_dia": 0,
+  "alcance_dia": 5,
   "alcance_data": "2026-12-30",
-  "views_total": 55
+  "views_total": 65
  }
 }
