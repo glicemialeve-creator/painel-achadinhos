@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-31T07:44:28-03:00",
+ "atualizado_em": "2026-12-31T15:14:57-03:00",
  "intervalo_min": 5,
  "data_hoje": "2026-12-31",
  "conta": {
@@ -107,8 +107,8 @@
   {
    "id": "120252030095390379",
    "nome": "[CNPJ] [B-Povao] [Vendas] Carrossel",
-   "status": "ACTIVE",
-   "status_efetivo": "ACTIVE",
+   "status": "PAUSED",
+   "status_efetivo": "PAUSED",
    "orcamento_dia": null,
    "orcamento_total": null,
    "hoje": {
@@ -153,8 +153,8 @@
   {
    "id": "120252029928240379",
    "nome": "[CNPJ] [A-Liberais] [Vendas] Carrossel",
-   "status": "ACTIVE",
-   "status_efetivo": "ACTIVE",
+   "status": "PAUSED",
+   "status_efetivo": "PAUSED",
    "orcamento_dia": null,
    "orcamento_total": null,
    "hoje": {
@@ -339,8 +339,8 @@
   "usuario": "achadinhosdanara.casa",
   "seguidores": 256,
   "posts": 59,
-  "alcance_dia": 0,
+  "alcance_dia": 4,
   "alcance_data": "2026-12-31",
-  "views_total": 64
+  "views_total": 71
  }
 }
