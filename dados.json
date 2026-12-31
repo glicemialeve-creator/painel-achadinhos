@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-31T15:14:57-03:00",
+ "atualizado_em": "2026-12-31T20:38:29-03:00",
  "intervalo_min": 5,
  "data_hoje": "2026-12-31",
  "conta": {
@@ -337,10 +337,10 @@
  ],
  "instagram": {
   "usuario": "achadinhosdanara.casa",
-  "seguidores": 256,
-  "posts": 59,
-  "alcance_dia": 4,
+  "seguidores": 257,
+  "posts": 62,
+  "alcance_dia": 10,
   "alcance_data": "2026-12-31",
-  "views_total": 71
+  "views_total": 105
  }
 }
