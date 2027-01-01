@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "atualizado_em": "2026-12-31T20:38:29-03:00",
+ "atualizado_em": "2027-01-01T01:00:17-03:00",
  "intervalo_min": 5,
- "data_hoje": "2026-12-31",
+ "data_hoje": "2027-01-01",
  "conta": {
   "id": "act_2666012413864221",
   "nome": "ADS 2027"
@@ -27,8 +27,8 @@
   "pct_pagina_lead": null
  },
  "ultimos_7_dias": {
-  "inicio": "2026-12-25",
-  "fim": "2026-12-31",
+  "inicio": "2026-12-26",
+  "fim": "2027-01-01",
   "gasto": 0.0,
   "impressoes": 0,
   "alcance": 0,
@@ -339,8 +339,8 @@
   "usuario": "achadinhosdanara.casa",
   "seguidores": 257,
   "posts": 62,
-  "alcance_dia": 10,
+  "alcance_dia": 16,
   "alcance_data": "2026-12-31",
-  "views_total": 105
+  "views_total": 129
  }
 }
