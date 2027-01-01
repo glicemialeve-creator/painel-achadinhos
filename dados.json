@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado_em": "2027-01-01T01:00:17-03:00",
+ "atualizado_em": "2027-01-01T09:21:32-03:00",
  "intervalo_min": 5,
  "data_hoje": "2027-01-01",
  "conta": {
@@ -339,8 +339,8 @@
   "usuario": "achadinhosdanara.casa",
   "seguidores": 257,
   "posts": 62,
-  "alcance_dia": 16,
-  "alcance_data": "2026-12-31",
-  "views_total": 129
+  "alcance_dia": 2,
+  "alcance_data": "2027-01-01",
+  "views_total": 81
  }
 }
