@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "atualizado_em": "2027-01-01T22:11:07-03:00",
+ "atualizado_em": "2027-01-02T04:41:55-03:00",
  "intervalo_min": 5,
- "data_hoje": "2027-01-01",
+ "data_hoje": "2027-01-02",
  "conta": {
   "id": "act_2666012413864221",
   "nome": "ADS 2027"
@@ -27,8 +27,8 @@
   "pct_pagina_lead": null
  },
  "ultimos_7_dias": {
-  "inicio": "2026-12-26",
-  "fim": "2027-01-01",
+  "inicio": "2026-12-27",
+  "fim": "2027-01-02",
   "gasto": 0.0,
   "impressoes": 0,
   "alcance": 0,
@@ -223,23 +223,23 @@
     "pct_pagina_lead": null
    },
    "ultimos_7_dias": {
-    "gasto": 11.84,
-    "impressoes": 684,
-    "alcance": 627,
+    "gasto": 8.84,
+    "impressoes": 552,
+    "alcance": 508,
     "frequencia": 1.09,
-    "cpm": 17.31,
-    "cliques_todos": 38,
-    "ctr_todos": 5.56,
-    "cpc_todos": 0.31,
-    "cliques_link": 38,
-    "ctr_link": 5.56,
-    "cpc_link": 0.31,
-    "paginas": 23,
-    "leads": 9,
-    "cpl": 1.32,
-    "custo_pagina": 0.51,
-    "pct_clique_pagina": 60.5,
-    "pct_pagina_lead": 39.1
+    "cpm": 16.01,
+    "cliques_todos": 29,
+    "ctr_todos": 5.25,
+    "cpc_todos": 0.3,
+    "cliques_link": 29,
+    "ctr_link": 5.25,
+    "cpc_link": 0.3,
+    "paginas": 15,
+    "leads": 4,
+    "cpl": 2.21,
+    "custo_pagina": 0.59,
+    "pct_clique_pagina": 51.7,
+    "pct_pagina_lead": 26.7
    }
   },
   {
@@ -269,23 +269,23 @@
     "pct_pagina_lead": null
    },
    "ultimos_7_dias": {
-    "gasto": 21.16,
-    "impressoes": 816,
-    "alcance": 678,
-    "frequencia": 1.2,
-    "cpm": 25.93,
-    "cliques_todos": 47,
-    "ctr_todos": 5.76,
-    "cpc_todos": 0.45,
-    "cliques_link": 45,
-    "ctr_link": 5.51,
-    "cpc_link": 0.47,
-    "paginas": 34,
-    "leads": 14,
-    "cpl": 1.51,
-    "custo_pagina": 0.62,
-    "pct_clique_pagina": 75.6,
-    "pct_pagina_lead": 41.2
+    "gasto": 11.0,
+    "impressoes": 433,
+    "alcance": 380,
+    "frequencia": 1.14,
+    "cpm": 25.4,
+    "cliques_todos": 29,
+    "ctr_todos": 6.7,
+    "cpc_todos": 0.38,
+    "cliques_link": 28,
+    "ctr_link": 6.47,
+    "cpc_link": 0.39,
+    "paginas": 21,
+    "leads": 8,
+    "cpl": 1.38,
+    "custo_pagina": 0.52,
+    "pct_clique_pagina": 75.0,
+    "pct_pagina_lead": 38.1
    }
   },
   {
@@ -315,23 +315,23 @@
     "pct_pagina_lead": null
    },
    "ultimos_7_dias": {
-    "gasto": 27.44,
-    "impressoes": 1654,
-    "alcance": 1384,
-    "frequencia": 1.2,
-    "cpm": 16.59,
-    "cliques_todos": 76,
-    "ctr_todos": 4.59,
-    "cpc_todos": 0.36,
-    "cliques_link": 69,
-    "ctr_link": 4.17,
-    "cpc_link": 0.4,
-    "paginas": 59,
-    "leads": 32,
-    "cpl": 0.86,
-    "custo_pagina": 0.47,
-    "pct_clique_pagina": 85.5,
-    "pct_pagina_lead": 54.2
+    "gasto": 15.09,
+    "impressoes": 969,
+    "alcance": 876,
+    "frequencia": 1.11,
+    "cpm": 15.57,
+    "cliques_todos": 36,
+    "ctr_todos": 3.72,
+    "cpc_todos": 0.42,
+    "cliques_link": 35,
+    "ctr_link": 3.61,
+    "cpc_link": 0.43,
+    "paginas": 33,
+    "leads": 20,
+    "cpl": 0.75,
+    "custo_pagina": 0.46,
+    "pct_clique_pagina": 94.3,
+    "pct_pagina_lead": 60.6
    }
   }
  ],
@@ -339,8 +339,8 @@
   "usuario": "achadinhosdanara.casa",
   "seguidores": 257,
   "posts": 62,
-  "alcance_dia": 10,
+  "alcance_dia": 11,
   "alcance_data": "2027-01-01",
-  "views_total": 109
+  "views_total": 116
  }
 }
